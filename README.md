@@ -9,6 +9,7 @@
 - :house_with_garden: I’m from Brazil.
 - 💼 Software Engineer at Nubank
 - :books: I’m currently learning everything.
+-  🌐 Portfolio: [emimuniz.github.io/portifolio](https://emimuniz.github.io/portifolio/)
 
 
 
